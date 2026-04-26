@@ -1,0 +1,31 @@
+problem:
+  # Project name is derived from config filename (titanic.yaml -> titanic)
+  description: "Predict passenger survival on the Titanic. Binary classification with mixed feature types (categorical + numerical) and missing values."
+  problem_type: binary_classification
+  target_column: survived
+
+data:
+  train_path: user_data/train.parquet
+  test_path: user_data/test.parquet
+  exclude_columns: []
+  feature_descriptions:
+    pclass: "Passenger class (1=first, 2=second, 3=third)"
+    sex: "Passenger sex (male/female)"
+    age: "Age in years (has missing values)"
+    sibsp: "Number of siblings/spouses aboard"
+    parch: "Number of parents/children aboard"
+    fare: "Ticket fare"
+    embarked: "Port of embarkation (C=Cherbourg, Q=Queenstown, S=Southampton)"
+
+evaluation:
+  primary_metric: auc
+  additional_metrics: [accuracy, f1, precision, recall]
+  higher_is_better: true
+
+budget:
+  experiments: 5
+  training_timeout: 120       # seconds — max time for model training
+  code_gen_timeout: 180       # seconds — max time for LLM to generate code
+
+llm:
+  model: sonnet

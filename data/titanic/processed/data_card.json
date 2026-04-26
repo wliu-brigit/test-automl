@@ -1,0 +1,332 @@
+{
+  "profile": {
+    "generated_by": "automl.profiler.data_profiler",
+    "train_rows": 1047,
+    "test_rows": 262,
+    "n_features": 9,
+    "target_column": "survived",
+    "features": {
+      "pclass": {
+        "dtype": "int64",
+        "missing_rate": 0.0,
+        "missing_count": 0,
+        "n_unique": 3,
+        "role": "numerical",
+        "distribution": {
+          "mean": 2.3142,
+          "std": 0.8317,
+          "min": 1.0,
+          "max": 3.0,
+          "skewness": -0.642,
+          "p10": 1.0,
+          "p25": 2.0,
+          "p50": 3.0,
+          "p75": 3.0,
+          "p90": 3.0
+        },
+        "zeros_rate": 0.0,
+        "negative_rate": 0.0,
+        "correlation_with_target": -0.2996,
+        "train_test_shift": {
+          "train_mean": 2.3142,
+          "test_mean": 2.2176,
+          "normalized_mean_diff": 0.1162,
+          "shift_detected": false
+        }
+      },
+      "name": {
+        "dtype": "str",
+        "missing_rate": 0.0,
+        "missing_count": 0,
+        "n_unique": 1047,
+        "role": "text",
+        "avg_length": 27.0,
+        "min_length": 12,
+        "max_length": 82,
+        "sample_values": [
+          "McCarthy, Miss. Catherine 'Katie'",
+          "del Carlo, Mrs. Sebastiano (Argenia Genovesi)",
+          "Andersson, Miss. Sigrid Elisabeth",
+          "Saad, Mr. Khalil",
+          "Abelseth, Miss. Karen Marie"
+        ],
+        "correlation_with_target": null
+      },
+      "sex": {
+        "dtype": "category",
+        "missing_rate": 0.0,
+        "missing_count": 0,
+        "n_unique": 2,
+        "role": "categorical",
+        "top_values": [
+          {
+            "value": "male",
+            "count": 675,
+            "frequency": 0.6447
+          },
+          {
+            "value": "female",
+            "count": 372,
+            "frequency": 0.3553
+          }
+        ],
+        "rare_categories_count": 0,
+        "correlation_with_target": 0.2673
+      },
+      "age": {
+        "dtype": "float64",
+        "missing_rate": 0.1996,
+        "missing_count": 209,
+        "n_unique": 92,
+        "role": "numerical",
+        "distribution": {
+          "mean": 29.6043,
+          "std": 14.3627,
+          "min": 0.3333,
+          "max": 80.0,
+          "skewness": 0.4431,
+          "p10": 14.0,
+          "p25": 21.0,
+          "p50": 28.0,
+          "p75": 38.375,
+          "p90": 50.0
+        },
+        "zeros_rate": 0.0,
+        "negative_rate": 0.0,
+        "correlation_with_target": -0.0731,
+        "train_test_shift": {
+          "train_mean": 29.6043,
+          "test_mean": 30.9964,
+          "normalized_mean_diff": 0.0969,
+          "shift_detected": false
+        }
+      },
+      "sibsp": {
+        "dtype": "int64",
+        "missing_rate": 0.0,
+        "missing_count": 0,
+        "n_unique": 7,
+        "role": "numerical",
+        "distribution": {
+          "mean": 0.4842,
+          "std": 1.0102,
+          "min": 0.0,
+          "max": 8.0,
+          "skewness": 3.6023,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 1.0,
+          "p90": 1.0
+        },
+        "zeros_rate": 0.6925,
+        "negative_rate": 0.0,
+        "correlation_with_target": -0.0169,
+        "train_test_shift": {
+          "train_mean": 0.4842,
+          "test_mean": 0.5573,
+          "normalized_mean_diff": 0.0723,
+          "shift_detected": false
+        }
+      },
+      "parch": {
+        "dtype": "int64",
+        "missing_rate": 0.0,
+        "missing_count": 0,
+        "n_unique": 7,
+        "role": "numerical",
+        "distribution": {
+          "mean": 0.3859,
+          "std": 0.8625,
+          "min": 0.0,
+          "max": 9.0,
+          "skewness": 3.7101,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 2.0
+        },
+        "zeros_rate": 0.766,
+        "negative_rate": 0.0,
+        "correlation_with_target": 0.1041,
+        "train_test_shift": {
+          "train_mean": 0.3859,
+          "test_mean": 0.3817,
+          "normalized_mean_diff": 0.0049,
+          "shift_detected": false
+        }
+      },
+      "fare": {
+        "dtype": "float64",
+        "missing_rate": 0.001,
+        "missing_count": 1,
+        "n_unique": 263,
+        "role": "numerical",
+        "distribution": {
+          "mean": 32.1668,
+          "std": 48.9158,
+          "min": 0.0,
+          "max": 512.3292,
+          "skewness": 4.1391,
+          "p10": 7.6396,
+          "p25": 7.8958,
+          "p50": 13.8166,
+          "p75": 30.9239,
+          "p90": 77.0084
+        },
+        "zeros_rate": 0.0115,
+        "negative_rate": 0.0,
+        "correlation_with_target": 0.2473,
+        "train_test_shift": {
+          "train_mean": 32.1668,
+          "test_mean": 37.8014,
+          "normalized_mean_diff": 0.1152,
+          "shift_detected": false
+        }
+      },
+      "cabin": {
+        "dtype": "str",
+        "missing_rate": 0.7851,
+        "missing_count": 822,
+        "n_unique": 155,
+        "role": "text",
+        "avg_length": 3.8,
+        "min_length": 1,
+        "max_length": 15,
+        "sample_values": [
+          "F G63",
+          "C47",
+          "B19",
+          "C23 C25 C27",
+          "E68"
+        ],
+        "correlation_with_target": null
+      },
+      "embarked": {
+        "dtype": "category",
+        "missing_rate": 0.0,
+        "missing_count": 0,
+        "n_unique": 3,
+        "role": "categorical",
+        "top_values": [
+          {
+            "value": "S",
+            "count": 730,
+            "frequency": 0.6972
+          },
+          {
+            "value": "C",
+            "count": 214,
+            "frequency": 0.2044
+          },
+          {
+            "value": "Q",
+            "count": 103,
+            "frequency": 0.0984
+          }
+        ],
+        "rare_categories_count": 0,
+        "correlation_with_target": 0.0424
+      }
+    },
+    "target": {
+      "dtype": "int64",
+      "type": "classification",
+      "n_classes": 2,
+      "class_distribution": {
+        "0": {
+          "count": 647,
+          "frequency": 0.618
+        },
+        "1": {
+          "count": 400,
+          "frequency": 0.382
+        }
+      },
+      "imbalance_ratio": 1.62
+    },
+    "feature_correlations_ranked": [
+      {
+        "feature": "pclass",
+        "abs_correlation": 0.2996,
+        "correlation": -0.2996
+      },
+      {
+        "feature": "sex",
+        "abs_correlation": 0.2673,
+        "correlation": 0.2673
+      },
+      {
+        "feature": "fare",
+        "abs_correlation": 0.2473,
+        "correlation": 0.2473
+      },
+      {
+        "feature": "parch",
+        "abs_correlation": 0.1041,
+        "correlation": 0.1041
+      },
+      {
+        "feature": "age",
+        "abs_correlation": 0.0731,
+        "correlation": -0.0731
+      },
+      {
+        "feature": "embarked",
+        "abs_correlation": 0.0424,
+        "correlation": 0.0424
+      },
+      {
+        "feature": "sibsp",
+        "abs_correlation": 0.0169,
+        "correlation": -0.0169
+      }
+    ]
+  },
+  "insights": {
+    "feature_notes": {
+      "pclass": "Strongest single predictor (corr=-0.2996) with a monotonic survival gradient: 61.9% (class 1) \u2192 42.3% (class 2) \u2192 26.5% (class 3); treat as ordinal or use target encoding rather than one-hot.",
+      "name": "Raw name is useless at 1047 unique values, but extracted title is a top-tier feature: Mrs=78.9%, Miss=66.7%, Mr=17.0%, Rev=0.0% \u2014 extract title as a categorical feature and group rare titles (Col, Major, Mlle, etc.) into an 'Other' bucket.",
+      "sex": "Second-strongest predictor (corr=+0.2673) with a massive 52.4 pp gap: female=72.0% survival vs male=19.6%; always include and prioritize in interaction terms.",
+      "age": "Moderate predictor (corr=-0.0731) with 20% missingness that is itself predictive (missing=28.2% vs present=40.7%); add a binary 'age_missing' flag and impute; children \u226419 have the highest bin survival at 47.1%.",
+      "sibsp": "Non-linear relationship with target: survival peaks at sibsp=1 (54.1%) then collapses at sibsp\u22655 (0.0%); do not treat as a linear feature \u2014 bin or use as part of a family_size aggregate.",
+      "parch": "Non-linear like sibsp: small family presence (parch=1\u20133) boosts survival to 58\u201362.5%, while parch=0 is 33.2% and parch\u22654 is 0.0%; combine with sibsp into a family_size feature.",
+      "fare": "Fourth-strongest predictor (corr=+0.2473) with a clear monotonic quintile pattern: 27.4% (lowest) \u2192 62.4% (highest); apply log1p transformation to handle the 12.7% outlier rate and right skew; impute 1 missing value with pclass median.",
+      "cabin": "78.5% missing but the missingness gap is enormous (present=65.3% vs missing=30.8%, a 34.5 pp delta); extract a binary 'has_cabin' feature and a 'cabin_deck' letter (B=68.8%, D=68.3%, E=74.2%); never use raw cabin string.",
+      "embarked": "Weak direct predictor (corr=+0.0424) but C (57.9%) diverges sharply from S/Q (33.2%/33.0%); its value is mainly in interaction with sex and pclass rather than as a standalone feature."
+    },
+    "key_findings": [
+      "pclass \u00d7 sex is the single most powerful interaction (spread=0.818): 1st-class females survive at 97.3% (n=110) while 2nd-class males survive at only 15.4% (n=136) \u2014 this interaction should be an explicit engineered feature.",
+      "Cabin missingness is a proxy for wealth/class: passengers with a recorded cabin survive at 65.3% vs 30.8% for those without one (34.5 pp gap), making 'has_cabin' a strong binary feature despite 78.5% missing rate.",
+      "Name titles are extremely discriminative: Mrs (78.9%), Miss (66.7%) and Master (49.0%) vs Mr (17.0%) and Rev (0.0%) \u2014 this single extraction from the name field rivals sex as a predictor.",
+      "Age missingness is not random: passengers with missing age survive at 28.2% vs 40.7% for those with known age (12.5 pp gap), indicating the missing-indicator flag is a necessary feature alongside any imputation.",
+      "Family size has an inverted-U survival pattern: sibsp=1 (54.1%) and parch=1\u20133 (58\u201362.5%) outperform both solo travelers (sibsp=0: 34.1%, parch=0: 33.2%) and large families (sibsp\u22655: 0.0%, parch\u22654: 0.0%); an engineered family_size = sibsp + parch with binned groupings (alone, small=1\u20133, large=4+) would capture this cleanly.",
+      "Fare outliers are substantial: 133 passengers (12.7%) fall outside the IQR fence at 65.47, with a max of 512.33; log1p(fare) is strongly recommended to prevent tree splits being dominated by extreme values.",
+      "Target class imbalance is moderate: 61.8% vs 38.2% \u2014 use stratified k-fold CV, and evaluate with AUC (already chosen) plus precision-recall AUC; avoid accuracy as a metric."
+    ],
+    "suggested_interactions": [
+      "pclass x sex",
+      "sex x embarked",
+      "title x pclass",
+      "pclass x sibsp",
+      "sex x parch",
+      "fare_log x pclass",
+      "cabin_deck x pclass",
+      "family_size_bin x sex",
+      "age_bin x pclass",
+      "has_cabin x pclass"
+    ],
+    "data_quality_notes": [
+      "age: 20.0% missing \u2014 missing is predictive (28.2% vs 40.7% survival), so add binary 'age_missing' flag BEFORE imputing; impute with median stratified by pclass+sex+title to preserve group structure rather than global median.",
+      "cabin: 78.5% missing \u2014 too sparse to use raw; extract 'has_cabin' (binary) and 'cabin_deck' (first letter, with 'Unknown' for missing) as the only usable signals; drop the raw cabin string.",
+      "fare: 1 missing value (0.1%) \u2014 impute with median fare for the same pclass; apply log1p transformation before modeling to handle right skew and 12.7% IQR outliers.",
+      "name: 1047 unique values \u2014 must extract title via regex (e.g., ', (\\w+)\\.') and group counts < 5 into 'Rare'; raw name leaks nothing useful and will cause overfitting.",
+      "sibsp and parch: 48 (4.6%) and 0 outliers respectively \u2014 sibsp outliers (values 5, 8) have 0% survival rate in training; these are real signal, not noise, so do not clip them.",
+      "embarked: 0 missing in the feature summary but historically this field has 2 missing values in the full Titanic dataset \u2014 verify test set and impute with mode ('S') if any appear.",
+      "Dataset size is small (1047 train rows): avoid high-cardinality encodings without regularization; use 5-fold stratified CV to get stable AUC estimates; tree ensembles (XGBoost/LightGBM) with modest depth are preferred over deep models."
+    ],
+    "generated_by": "automl.profiler.data_brain",
+    "generated_at": "2026-04-15T15:43:24.577582"
+  }
+}

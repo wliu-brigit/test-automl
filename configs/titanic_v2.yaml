@@ -1,0 +1,33 @@
+problem:
+  description: "Predict passenger survival on the Titanic. Binary classification with mixed feature types, missing values, and high-cardinality string features (name, cabin)."
+  problem_type: binary_classification
+  target_column: survived
+
+data:
+  train_path: data/titanic/processed/train.parquet
+  test_path: data/titanic/processed/test.parquet
+  exclude_columns: []
+  feature_descriptions:
+    pclass: "Passenger class (1=first, 2=second, 3=third)"
+    name: "Full passenger name, e.g. 'Braund, Mr. Owen Harris'. Contains title (Mr/Mrs/Miss/Master) and surname."
+    sex: "Passenger sex (male/female)"
+    age: "Age in years (20% missing)"
+    sibsp: "Number of siblings/spouses aboard"
+    parch: "Number of parents/children aboard"
+    fare: "Ticket fare (some passengers share a ticket, so one fare covers multiple people)"
+    cabin: "Cabin number, e.g. 'C85' or 'B57 B59'. First letter = deck (A-G). 77% missing — missingness itself is informative."
+    embarked: "Port of embarkation (C=Cherbourg, Q=Queenstown, S=Southampton)"
+
+evaluation:
+  primary_metric: auc
+  additional_metrics: [accuracy, f1, precision, recall]
+  higher_is_better: true
+
+budget:
+  experiments: 5
+  training_timeout: 120
+  code_gen_timeout: 300
+
+llm:
+  model: sonnet
+  brain_mode: agentic

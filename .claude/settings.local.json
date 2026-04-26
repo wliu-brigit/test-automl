@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://api.github.com/search/repositories?q=user:karpathy+auto\")",
+      "Bash(python3 -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(r['full_name'], r['description'], r['html_url']\\) for r in data.get\\('items',[]\\)]\")",
+      "WebSearch",
+      "WebFetch(domain:www.cerebras.ai)",
+      "WebFetch(domain:gist.github.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:deepwiki.com)",
+      "WebFetch(domain:thenewstack.io)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\")",
+      "Bash(uv init *)",
+      "Bash(uv run python -c ' *)",
+      "Bash(uv run *)",
+      "Bash(claude -p --bare --no-session-persistence --output-format text --model sonnet)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(claude -p --no-session-persistence --output-format text --model sonnet)",
+      "Bash(pkill -f \"uv run automl\")",
+      "Bash(pkill -f \"claude.*-p.*sonnet\")",
+      "Bash(brew list *)",
+      "Bash(brew install *)",
+      "Bash(kill -9 99242)",
+      "Bash(pkill -9 -f \"uv run automl\")",
+      "Bash(pkill -9 -f \"claude.*-p.*sonnet\")",
+      "Bash(awk '{print $2, $11, $12}')",
+      "Bash(kill -9 3476)",
+      "Bash(pkill -9 -f \"claude.*-p\")",
+      "Bash(awk '{print $2, $9, $11, $12}')",
+      "Bash(awk '{print $2, $9}')",
+      "Bash(python3 src/automl/intelligence/timeout_wrapper.py 3 sleep 10)",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(uv add *)",
+      "Bash(awk '{print $2, $9, $11}')",
+      "Bash(ps -p 16384 -o pid,state,etime)",
+      "Bash(ps -p 16385 -o pid,state,etime)",
+      "Bash(ps -p 16384,16385 -o pid,state)"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+## First Experiment — Baseline
+
+This is the very first experiment. Establish a baseline with a simple, reliable model.
+
+Problem type: {{ problem_type }}
+Primary metric: {{ primary_metric }} ({{ "higher" if higher_is_better else "lower" }} is better)
+Time budget: {{ time_budget }}s
+{% if constraints %}
+
+## User Constraints (MUST follow)
+The user has specified the following constraints. You MUST adhere to these even in the baseline.
+
+{{ constraints }}
+{% endif %}
+
+## Data Schema
+{{ schema_text }}
+
+## Sample Data (first 5 rows)
+{{ head_text }}
+
+## Your Task
+Write a simple baseline model. For classification, use LogisticRegression or RandomForest.
+For regression, use Ridge or RandomForest. Handle missing values and categorical features.
+Keep it simple — this is just the starting point.
+
+Set metadata name to "baseline", strategy to "baseline", parent_id to null.

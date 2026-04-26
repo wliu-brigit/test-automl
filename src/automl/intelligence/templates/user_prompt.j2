@@ -1,0 +1,45 @@
+## Problem
+{{ problem_description if problem_description else "No additional problem description provided." }}
+Problem type: {{ problem_type }}
+Primary metric: {{ primary_metric }} ({{ "higher" if higher_is_better else "lower" }} is better)
+**Current time budget per experiment: {{ time_budget }}s** — your model's fit() must complete within this limit.
+Note: the Budget(s) column in history shows the budget used for each past experiment.
+If past experiments timed out, consider simpler models or fewer hyperparameter sweeps.
+{% if constraints %}
+
+## User Constraints (MUST follow)
+The user has specified the following constraints. You MUST adhere to these in your model code.
+Violating these constraints is not acceptable — they override the default strategy guidance.
+
+{{ constraints }}
+{% endif %}
+
+## Data Schema
+{{ schema_text }}
+
+## Sample Data (first 5 rows)
+{{ head_text }}
+
+## Experiment History ({{ turn_number }}/{{ max_turns }} experiments used)
+The history shows train/val/test metrics and the time budget each experiment ran under.
+Experiments with status 'timeout' exceeded their budget — avoid repeating those approaches.
+{{ history_text }}
+{% if best_code and best_id is not none %}
+
+## Current Best Model (experiment #{{ best_id }}, {{ primary_metric }}: {{ best_score }})
+```python
+{{ best_code }}
+```
+{% endif %}
+{% if last_code and last_id is not none %}
+
+## Most Recent Experiment (experiment #{{ last_id }}, {{ primary_metric }}: {{ last_score }}, status: {{ last_status }})
+```python
+{{ last_code }}
+```
+{% endif %}
+
+## Your Task
+Propose experiment #{{ turn_number + 1 }} of {{ max_turns }}.
+Consider the history above. What has worked? What hasn't? What's worth trying next?
+You have {{ max_turns - turn_number }} experiments remaining — pace your strategy accordingly.
